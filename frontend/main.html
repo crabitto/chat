@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chat</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <!-- <script src="scripts/main.js" defer></script> -->
+  <script type="module" src="scripts/main.js"></script>
+</head>
+<body>
+  <div class="chat-wrapper">
+
+    <div class="users-panel">
+      <div class="me-block" id="meBlock">
+        <span id="myusername">me@example.com</span>
+        <button id="logoutBtn" class="logout-btn" title="Logout">
+          <img src="logout.png" alt="logout">
+        </button>
+      </div>
+      <button id="toggleUsersBtn" class="showUser-btn">Показать дебилов</button>
+      <div id="usersList" class="users-container"></div>
+    </div>
+
+    <div class="chat-container">
+      <div class="chat-header" id="chatHeader">
+        <div class="chat-info">
+          <span class="chat-username" id="chatUsername">Общий</span>
+          <span class="chat-status" id="chatStatus">был в сети недавно</span>
+        </div>
+        <div class="chat-actions">
+          <button class="call-btn" title="Call">
+            <img src="call.png" alt="call">
+          </button>
+        </div>
+      </div>
+      <div class="messages" id="messages"></div>
+      <div class="input-container">
+        <input type="text" id="msgInput" placeholder="Type your message...">
+        <button id="sendBtn">Send</button>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>

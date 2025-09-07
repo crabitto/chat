@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login/Register</title>
+  <link rel="stylesheet" href="styles/login.css">
+</head>
+  <body><div class="card" id="loginCard">
+    <h2>Login</h2>
+    <div class="message-box" id="loginError"></div>
+    <form id="loginForm">
+      <input type="email" name="email" placeholder="Email" required><br>
+      <input type="password" name="password" placeholder="Password" required><br>
+      <button type="submit">Login</button>
+    </form>
+    <button class="link-btn">Register</button>
+  </div>
+
+  <div class="card" id="registerCard" style="display:none;">
+    <h2>Register</h2>
+    <div class="message-box" id="registerMessage"></div>
+    <form id="registerForm">
+      <input type="email" name="email" placeholder="Email" required><br>
+      <input type="text" name="username" placeholder="Username" required><br>
+      <input type="password" name="password" placeholder="Password" required><br>
+      <button type="submit">Register</button>
+    </form>
+    <button class="link-btn">Back</button>
+  </div>
+  <script src="scripts/login.js"></script>
+</body>
+</html>

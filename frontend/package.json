@@ -1,0 +1,1 @@
+{"name":"frontend","version":"1.0.0","scripts":{"start":"vite --port 3000 --host"},"devDependencies":{"vite":"^4.0.0"},"dependencies": {"socket.io-client": "^4.7.5"}}
